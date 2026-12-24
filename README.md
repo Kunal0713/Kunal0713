@@ -1,92 +1,56 @@
 
+<!-- ============== KUNAL.EXE ============== -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=KUNAL.EXE&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=ENTERING%20MY%20DIGITAL%20UNIVERSE&descAlignY=60&descSize=15" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:32105B,70:5530A8,100:00C6FF&height=230&section=header&text=KUNAL.EXE&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=THE%20DIGITAL%20UNIVERSE&descSize=20&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Kunal+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Creative+Thinker+%F0%9F%A7%A0;Turning+Ideas+Into+Reality+%E2%9C%A8;Always+Learning.+Always+Building." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=INITIALIZING+KUNAL.EXE...;HELLO+WORLD!+I'M+KUNAL+%F0%9F%91%8B;FULL+STACK+DEVELOPER+%F0%9F%92%BB;CREATIVITY+MEETS+TECHNOLOGY+%E2%9C%A8;WELCOME+TO+MY+DIGITAL+UNIVERSE+%F0%9F%8C%8C" alt="Animated introduction"/>
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Kunal0713&label=PROFILE+VISITORS&color=8b5cf6&style=for-the-badge)
+<img src="https://komarev.com/ghpvc/?username=Kunal0713&label=EXPLORERS+VISITED&color=8A2BE2&style=for-the-badge"/>
 
 </div>
-
----
-
-<h2 align="center">🌌 ABOUT ME</h2>
-
-<div align="center">
-
-### Hello, World! I'm Kunal.
-
-I'm a **Full Stack Developer** who loves exploring technology, building digital experiences and transforming creative ideas into functional solutions.
-
-I believe great development is not just about writing code — it's about creativity, curiosity and continuously improving.
 
 <br/>
 
-💻 Passionate about Software Development
+<div align="center">
 
-🧠 Always learning something new
+## ◈ WHO AM I?
 
-⚡ Exploring the world of Full Stack Development
+<img align="right" width="180" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
-🎯 Open to Internship & Career Opportunities
+### Hey there! I'm Kunal 👨‍💻
 
-🚀 Turning imagination into innovation
+A developer with a creative mindset and a passion for technology.
+
+I love exploring the digital world, learning new technologies and turning ideas into experiences through code.
+
+**Not just writing code. Creating possibilities.**
+
+<br clear="right"/>
 
 </div>
 
 ---
 
-<h2 align="center">⚡ MY TECH UNIVERSE</h2>
-
-<h3 align="center">💻 Programming Languages</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
-</p>
-
-<h3 align="center">🎨 Web Development</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
-</p>
-
-<h3 align="center">🛠️ Developer Tools</h3>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-</p>
-
----
-
-<h2 align="center">📊 MY GITHUB ACTIVITY</h2>
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kunal0713&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=67E8F9&text_color=FFFFFF"/>
+## ◈ THE DEVELOPER'S DNA
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal0713&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,git,github,vscode&theme=dark&perline=4"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PYTHON-8B5CF6?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVA-06B6D4?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=Kunal0713&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=67E8F9&currStreakLabel=A78BFA"/>
-
-</div>
-
----
-
-<h2 align="center">🧬 MY DEVELOPER MINDSET</h2>
-
-<div align="center">
-
-| MINDSET | PHILOSOPHY |
-|:---:|:---|
-| 🧠 THINK | Think beyond limitations |
-| ⚡ CREATE | Turn ideas into reality |
-| 🔥 LEARN | Never stop exploring |
-| 🚀 EVOLVE | Become better every day |
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 
 </div>
 
@@ -94,14 +58,62 @@ I believe great development is not just about writing code — it's about creati
 
 <div align="center">
 
-### ✨ CODE IS MY LANGUAGE. CREATIVITY IS MY IDENTITY.
+## ◈ INSIDE MY MIND
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=500&lines=Think.+Build.+Innovate.;Stay+Curious.+Stay+Creative.;The+Journey+Never+Ends+%F0%9F%9A%80" alt="Developer quote"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=700&color=A78BFA&center=true&vCenter=true&width=600&lines=while(alive)%7B+learn()%3B+build()%3B+repeat()%3B+%7D;Curiosity+is+my+superpower.;Every+bug+is+another+lesson.;Ideas+are+worth+building." alt="Developer mindset"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ GITHUB CONSTELLATION
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kunal0713&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&icon_color=00E5FF&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kunal0713&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BD93F9&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=Kunal0713&theme=tokyonight&hide_border=true&background=0D1117&ring=BD93F9&fire=00E5FF&currStreakLabel=BD93F9"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ MY CONTRIBUTION GALAXY 🐍
+
+<img src="https://raw.githubusercontent.com/Kunal0713/Kunal0713/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## ◈ BEYOND THE CODE
+
+<img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="200"/>
+
+### THINK. CREATE. INNOVATE. REPEAT.
+
+**I don't just follow technology. I explore what's possible with it.**
 
 <br/>
 
-**Thanks for visiting my digital space!**
+<a href="https://github.com/Kunal0713">
+<img src="https://img.shields.io/badge/EXPLORE_MY_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+universe!;See+you+in+the+next+commit+%F0%9F%9A%80" alt="Goodbye animation"/>
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,40:5530A8,100:090014&height=130&section=footer"/>
+
+<!-- ============ END KUNAL.EXE ============ -->
