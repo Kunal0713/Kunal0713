@@ -1,132 +1,111 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:08001f,30:32105e,65:7138b6,100:00d4ff&text=KUNAL.EXE&fontColor=ffffff&fontSize=80&fontAlignY=42&animation=fadeIn&desc=WELCOME%20TO%20MY%20DIGITAL%20UNIVERSE&descSize=16&descAlignY=62"/>
+<!-- LIQUID FLOW HEADER -->
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2500&pause=800&color=8BE9FD&center=true&vCenter=true&width=700&lines=INITIALIZING+KUNAL.EXE...;HEY%2C+I'M+KUNAL+%F0%9F%91%8B;FULL+STACK+DEVELOPER+%F0%9F%92%BB;CREATIVITY+MEETS+TECHNOLOGY+%E2%9C%A8;ALWAYS+LEARNING.+ALWAYS+BUILDING." alt="Animated introduction"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:080019,25:30105D,50:6242B9,75:087DAD,100:00E5FF&text=KUNAL.EXE&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=BEYOND%20THE%20ORDINARY&descSize=18&descAlignY=62"/>
+
+<!-- ANIMATED INTRO -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2000&pause=700&color=67E8F9&center=true&vCenter=true&width=700&height=60&lines=%3E+BOOTING+KUNAL.EXE...;%3E+IDENTITY+CONFIRMED%3A+KUNAL;%3E+FULL+STACK+DEVELOPER;%3E+CREATIVITY+IS+MY+SUPERPOWER;%3E+WELCOME+TO+MY+UNIVERSE+%E2%9C%A8" alt="Animated terminal"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Kunal0713&style=for-the-badge&color=8B5CF6&label=DIGITAL+EXPLORERS"/>
+<img src="https://komarev.com/ghpvc/?username=Kunal0713&style=for-the-badge&color=7C3AED&label=EXPLORERS"/>
 
 </div>
 
 <br/>
+
+<!-- INTRODUCTION -->
 
 <div align="center">
 
-# ◈ THE HUMAN BEHIND THE CODE
+## ◉ TRANSMISSION RECEIVED
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="260"/>
 
-### Hey there! I'm Kunal 👨‍💻
+### Hello, Internet! I'm Kunal 👋
 
-**Full Stack Developer | Creative Thinker | Tech Explorer**
+**A Full Stack Developer with an imagination that never stops.**
 
-I love transforming imagination into digital experiences.
+I explore technology, experiment with ideas and enjoy creating digital experiences.
 
-I'm passionate about programming, web technologies and exploring creative ways to solve real-world problems.
+My philosophy is simple:
 
-I believe great things happen when creativity meets technology.
-
-<br/>
-
-> "Don't just follow the future. Build it."
+**Think beyond boundaries. Create beyond expectations.**
 
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,50:00D4FF,100:8B5CF6"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:8B5CF6,50:00E5FF,100:8B5CF6"/>
+
+<!-- SKILLS -->
 
 <div align="center">
 
-# ◈ MY TECH UNIVERSE
+## ◉ THE TECHNOLOGY MATRIX
 
-### The technologies powering my creativity
+### `01` — LANGUAGE CORE
 
-<br/>
-
-### 💻 PROGRAMMING LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark&perline=3"/>
 
 <br/><br/>
 
-### 🎨 WEB DEVELOPMENT
+### `02` — WEB DIMENSION
 
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
-
-<br/><br/>
-
-### ⚙️ TOOLS & TECHNOLOGIES
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=2"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/PYTHON-8B5CF6?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVA-06B6D4?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+### `03` — DEVELOPMENT ECOSYSTEM
 
-<br/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=docker,git,github,vscode&theme=dark&perline=4"/>
 
 </div>
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:00D4FF,50:8B5CF6,100:00D4FF"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:00E5FF,50:8B5CF6,100:00E5FF"/>
+
+<!-- DEVELOPER PERSONALITY -->
 
 <div align="center">
 
-# ◈ INSIDE MY MIND
+## ◉ MY INNER ALGORITHM
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=800&color=C4B5FD&center=true&vCenter=true&width=650&lines=while(alive)%7B+learn()%3B+create()%3B+evolve()%3B+%7D;Curiosity+fuels+my+creativity.;Every+challenge+is+an+opportunity.;Dream+it.+Design+it.+Develop+it." alt="Developer mindset"/>
-
-<br/><br/>
-
-| 🧠 THINK | ⚡ CREATE | 🌱 LEARN | 🚀 EVOLVE |
-|:---:|:---:|:---:|:---:|
-| Beyond limits | With purpose | Every day | Always forward |
-
-</div>
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:8B5CF6,50:00D4FF,100:8B5CF6"/>
-
-<div align="center">
-
-# ◈ MY CONTRIBUTION GALAXY 🐍
-
-<img src="https://raw.githubusercontent.com/Kunal0713/Kunal0713/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=170&color=0:00D4FF,50:5133A5,100:090014&text=STAY%20CREATIVE.&fontColor=ffffff&fontSize=48&animation=fadeIn"/>
-
-### ✨ CODE IS MY LANGUAGE. CREATIVITY IS MY IDENTITY.
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1000&color=8BE9FD&center=true&vCenter=true&width=500&lines=Thanks+for+visiting+my+universe!;Keep+building.+Keep+dreaming.+%F0%9F%9A%80" alt="Closing animation"/>
-
-<br/>
-
-<a href="https://github.com/Kunal0713">
-<img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2500&pause=800&color=C4B5FD&center=true&vCenter=true&width=600&lines=while(true)%7B+learn()%3B+build()%3B+repeat()%3B+%7D;Curiosity+%3E+Comfort;Creativity+%2B+Code+%3D+Possibilities;Never+stop+evolving." alt="Animated coding philosophy"/>
 
 <br/><br/>
 
-**Made with curiosity, creativity and ☕ by Kunal.**
+<table>
+<tr>
+<td align="center">🧠<br/><b>IMAGINE</b></td>
+<td align="center">⚡<br/><b>CREATE</b></td>
+<td align="center">🌌<br/><b>EXPLORE</b></td>
+<td align="center">🚀<br/><b>EVOLVE</b></td>
+</tr>
+</table>
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:5133A5,100:090014&height=120&section=footer"/>
+<br/>
+
+<!-- FINAL ANIMATION -->
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00E5FF,35:5935AA,70:30105D,100:080019&text=KEEP%20CREATING.&fontColor=FFFFFF&fontSize=48&animation=fadeIn&section=footer"/>
+
+### ✦ THE FUTURE IS BUILT BY THE CURIOUS.
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=550&lines=Thanks+for+entering+my+universe.;See+you+in+the+next+commit.+%F0%9F%9A%80" alt="Goodbye animation"/>
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/EXPLORE_MY_WORLD-181717?style=for-the-badge&logo=github)](https://github.com/Kunal0713)
+
+**Designed by curiosity. Powered by code.**
+
+</div>
