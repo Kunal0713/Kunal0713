@@ -1,49 +1,39 @@
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=26&duration=2500&pause=800&color=53F5B0&center=true&vCenter=true&width=700&height=65&lines=HELLO%2C+I'M+KUNAL+%F0%9F%91%8B;FULL+STACK+DEVELOPER;WELCOME+TO+MY+TECH+UNIVERSE+%F0%9F%8C%8C" alt="Animated Kunal introduction"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./light.svg">
+  <img src="./dark.svg" alt="Kunal — Full Stack Developer. Python, Java, JavaScript, HTML, CSS, Docker, Git and GitHub.">
+</picture>
 
-### `> whoami`
-
-**Kunal | Full Stack Developer | Technology Enthusiast**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:064E3B,50:53F5B0,100:00D4FF"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=650&lines=Curious+mind.+Builder+spirit.;Turning+ideas+into+digital+experiences.;Always+learning.+Always+building." alt="Animated introduction">
 
 </div>
 
-### 🌌 Beyond the Code
+## About
 
-I'm a developer driven by curiosity, creativity and the desire to build meaningful digital experiences.
+Hey, I'm **Kunal** — a Full Stack Developer and technology enthusiast. I enjoy exploring software development, learning new technologies, and turning ideas into useful digital experiences.
 
-I enjoy exploring technologies, solving problems and transforming innovative ideas into functional solutions.
+I'm currently looking for **internship and entry-level software development opportunities**.
 
-<details>
-<summary>✨ <b>Discover my developer mindset</b></summary>
-
-- 🧠 Think creatively and solve problems.
-- 💻 Build with passion and purpose.
-- 🌱 Learn, experiment and improve.
-- 🚀 Turn imagination into innovation.
-
-</details>
+## Tech stack
 
 <div align="center">
 
-### ⚡ MY TECH DNA
-
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,docker,git,github,vscode&theme=dark&perline=5"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=700&color=53F5B0&center=true&vCenter=true&width=550&lines=Python+%7C+Java+%7C+JavaScript;HTML+%7C+CSS+%7C+Docker;Git+%7C+GitHub+%7C+VS+Code" alt="Animated tech stack"/>
-
-<br/>
-
-### ✦ MY DEVELOPER PHILOSOPHY
-
-**Imagine → Engineer → Create → Evolve**
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,docker,git,github,vscode&theme=dark&perline=5" alt="Python, Java, JavaScript, HTML, CSS, Docker, Git, GitHub and VS Code">
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:052E2B,50:047857,100:53F5B0&section=footer"/>
+- **Languages:** Python, Java, JavaScript
+- **Web:** HTML5, CSS3
+- **Tools:** Docker, Git, GitHub, Visual Studio Code
 
+## Connect
+
+- GitHub: [@Kunal0713](https://github.com/Kunal0713)
+
+<div align="center">
+
+**Think. Build. Learn. Evolve.** 🚀
+
+</div>
