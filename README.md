@@ -1,44 +1,43 @@
-<!-- ==================== ANIMATED WAVE HEADER ==================== -->
+<!-- ==================== ANGLED CYBERPUNK HEADER ==================== -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:06B6D4&height=220&section=header&text=Hey,%20I'm%20Kunal!&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Technology%20Enthusiast&descAlignY=58&descSize=20" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=shark&color=0:050505,40:141414,100:00FF9C&height=190&section=header&text=KUNAL_0713&fontSize=58&fontColor=00FF9C&fontAlignY=42&desc=%5B%20FULL_STACK_ENGINEER%20%2F%2F%20SYSTEM_ARCHITECT%20%5D&descAlignY=68&descSize=16&descColor=E2E8F0&stroke=00FF9C&strokeWidth=1" alt="Cyber Header" />
 </div>
 
-<!-- ==================== TYPING ANIMATION ==================== -->
+<!-- ==================== TERMINAL BOOT TYPING EFFECT ==================== -->
 <div align="center">
-  <a href="https://github.com/Kunal0713">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Turning+creative+ideas+into+digital+experiences+%E2%9C%A8;Python+%E2%80%A2+Java+%E2%80%A2+JavaScript+%E2%80%A2+HTML5+%E2%80%A2+CSS3+%E2%80%A2+Docker;Think+creatively.+Code+passionately.+Build+fearlessly.+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<!-- ==================== PROFILE BADGES ==================== -->
-<div align="center">
-  <a href="https://github.com/Kunal0713">
-    <img src="https://komarev.com/ghpvc/?username=Kunal0713&label=Profile%20Views&color=06B6D4&style=for-the-badge" alt="Profile Views" />
-  </a>
-  <a href="https://github.com/Kunal0713?tab=followers">
-    <img src="https://img.shields.io/github/followers/Kunal0713?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="GitHub Followers" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Dev-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" alt="Focus" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3200&pause=900&color=00FF9C&background=0A0A0A&center=true&vCenter=true&width=720&height=45&lines=%3E+initializing+kunal_0713.exe...+%5BOK%5D;%3E+loading+stack:+Python+%7C+Java+%7C+JS+%7C+Docker;%3E+status:+building+fearlessly+%E2%9A%A1" alt="Terminal Output" />
 </div>
 
 <br/>
 
-<!-- ==================== ANIMATED DIVIDER ==================== -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<!-- ==================== HUD STATUS BAR ==================== -->
+<div align="center">
+  <img src="https://img.shields.io/badge/SYS.STATUS-ONLINE-00FF9C?style=for-the-badge&labelColor=0D1117" alt="Status" />
+  <img src="https://img.shields.io/badge/NODE-%40Kunal0713-38BDF8?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Node" />
+  <img src="https://komarev.com/ghpvc/?username=Kunal0713&label=SIGNALS&color=FF007F&style=for-the-badge&labelColor=0D1117" alt="Profile Views" />
+</div>
 
-## 👨‍💻 About Me
+<br/>
 
-I'm a **Full Stack Developer and Technology Enthusiast** passionate about turning creative ideas into innovative digital experiences. I enjoy exploring the world of software development, building modern web experiences, and solving problems through code.
+<!-- ==================== SPLIT DASHBOARD LAYOUT ==================== -->
+<table width="100%">
+  <tr>
+    <td width="52%" valign="top">
 
-```python
-class Kunal:
-    def __init__(self):
-        self.username = "Kunal0713"
-        self.role = "Full Stack Developer & Tech Enthusiast"
-        self.languages = ["Python", "Java", "JavaScript", "HTML5", "CSS3"]
-        self.tools = ["Docker", "Git", "GitHub", "VS Code"]
+### `[01] // CORE_PROFILE`
 
-    def mission(self):
-        return "Continuously learning, experimenting, and transforming imagination into real-world solutions."
+```yaml
+identity: Kunal
+handle:   "@Kunal0713"
+role:     Full Stack Developer & Tech Enthusiast
+mode:     Creative Engineering
+
+philosophy:
+  - Think creatively.
+  - Code passionately.
+  - Build fearlessly.
+
+mission: >
+  Continuously learning, experimenting with
+  new technologies, and transforming
+  imagination into real-world solutions.
